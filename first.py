@@ -1,1 +1,1 @@
-print("hello this is mai")
+print("hello ")
