@@ -1,1 +1,1 @@
-print("helloooooooooooo maimura ")
+print("helloooo")
